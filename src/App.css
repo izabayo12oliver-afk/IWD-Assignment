@@ -1,38 +1,175 @@
-.App {
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 20px;
+  background: #26215c;
+  position:static;
+  justify-content: center;
+  
+
+}
+.brand {
+  color: #eeedfe;
+  font-weight: bold;
+  font-size: 16px;
+  margin-right: 16px;
+  justify-content: flex-start;
+}
+.nav-link {
+  color: #cecbf6;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;}
+  
+.nav-link:hover {
+  background: #3c3489;
+}
+.nav-link.active {
+  background: #eeedfe;
+  color: #26215c;
+}
+
+/* Page layout */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-top: -8px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* Exercise card */
+.card {
+  background: white;
+  border: 1px solid #e2e2ea;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  background: #e6f1fb;
+  color: #0c447c;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.card-title {
+  font-weight: bold;
+  font-size: 15px;
+}
+.card-desc {
+  color: #666;
+  font-size: 13px;
+  margin: 6px 0 12px;
+}
+.demo {
+  background: #f4f4f8;
+  border-radius: 8px;
+  padding: 16px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Buttons and inputs */
+.btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.btn:hover {
+  background: #eee;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.btn-on {
+  background: #0f6e56;
   color: white;
+  border: none;
+  font-weight: bold;
+}
+.btn-on:hover {
+  background: #085041;
+}
+.btn-off {
+  background: #a32d2d;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+.btn-off:hover {
+  background: #791f1f;
 }
 
-.App-link {
-  color: #61dafb;
+/* Counter */
+.counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.count {
+  font-size: 24px;
+  font-weight: bold;
+  min-width: 30px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Hover box */
+.hover-box {
+  padding: 24px;
+  border-radius: 8px;
+  color: #26215c;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+/* Simple form */
+.simple-form {
+  display: flex;
+  gap: 8px;
+}
+.simple-form input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Dropdown */
+.dropdown-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.dropdown-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+.dropdown-list li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.dropdown-list li:hover {
+  background: #eeedfe;
 }
